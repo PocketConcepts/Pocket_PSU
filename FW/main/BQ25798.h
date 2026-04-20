@@ -45,6 +45,7 @@ public:
     
 
     void setupRegisters();
+    void OneshotADC();
 
     uint16_t readV_Bat();
     int16_t readI_Bat();
@@ -56,6 +57,8 @@ public:
     void toggleVOTG();
     void VOTG_ON();
     void VOTG_OFF();
+    void up();
+    void down();
 
     uint16_t incChargeCurrent(uint16_t current_mA);
     uint16_t decChargeCurrent(uint16_t current_mA);

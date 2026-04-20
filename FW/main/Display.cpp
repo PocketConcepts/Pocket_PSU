@@ -1,5 +1,6 @@
 #include "Display.h"
 #include "HW.h"
+#include "BQ25798.h"
 
 void Display::sendCommand(uint8_t cmd) {
     writeOLEDCommand(cmd);
@@ -202,8 +203,10 @@ void Display::clearBorder() {
 void Display::toggleBorder() {
     if (borderVisible) {
         clearBorder();
+        //bq.down();
     } else {
         drawBorder();
+        //bq.up();
     }
     borderVisible = !borderVisible;
 }

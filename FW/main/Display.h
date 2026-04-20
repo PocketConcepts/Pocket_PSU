@@ -4,6 +4,8 @@
 #include <TinyMegaI2C.h>
 #include "font6x8_minimal.h"
 #include "UI.h"  // include UI.h because we need UIPage
+#include "BQ25798.h"
+#include "HW.h" 
 
 // Display page enum — used internally in Display
 enum DisplayPage {  
